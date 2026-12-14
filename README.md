@@ -14,6 +14,7 @@ reports, trains the baselines and the neural models, and produces the tables and
 | `scripts/` | Command-line entry points for every stage |
 | `configs/` | One YAML file per model of the paper (B1–B8, A1–A9, variants) |
 | `analysis/` | Scripts for the figures and the single-descriptor analyses, with their result tables in `analysis/data/` |
+| `manifest/` | Record manifests with splits and flare labels, as used in the paper |
 | `docs/baselines.md` | Definition of every baseline |
 | `tests/` | Unit tests |
 
@@ -42,6 +43,22 @@ One file of the public dataset is needed before the first step and is not redist
 It maps each HARP number to the archive of the dataset that holds it.
 
 Every script takes a data root (`--root`). The pipeline writes `manifest/`, `labels/`, `shards/` and `reports/` there.
+
+## Record manifests
+
+`manifest/` holds the exact records and labels of the paper, one row per hourly record:
+
+| File | Records | Use |
+|---|---|---|
+| `records_2011-2016_2022-2025.csv.gz` | 350,267 | Train (2011–2014), validation (2015–2016), test (2022–2025) |
+| `records_2017-2021.csv.gz` | 34,967 | Additional test period |
+
+Columns: `harpnum` and `t_rec` identify the SHARP record. `noaa_ars`, `noaa_num`, `lon_fwt` and `quality` come from the
+SHARP keywords. `year` and `split` give the HARP-level split. `label_class`, `label_rank` (0 none, 1 C, 2 M, 3 X) and
+`label_peak_flux` (W/m², after the GOES rescaling) describe the largest flare of the region within the next 24 h.
+
+`scripts/build_manifest.py` rebuilds these tables from the public sources. The rebuilt table has two more columns
+that the pipeline uses (the JSOC segment path and the archive number of the public mask dataset).
 
 ## Reproducing the results
 
