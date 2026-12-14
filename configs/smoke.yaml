@@ -1,0 +1,11 @@
+name: smoke
+kind: neural
+task: m1
+dataset: real
+input: bands
+gate: ordinal
+temporal: transformer
+fusion: gated
+epochs: 1
+max_train_samples: 2000
+seeds: [0]

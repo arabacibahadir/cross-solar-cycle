@@ -1,0 +1,4 @@
+name: B2
+kind: tabular
+input: none
+tabular: xgboost

@@ -1,0 +1,5 @@
+name: A7
+gate: ordinal
+temporal: transformer
+fusion: gated
+frames: 3

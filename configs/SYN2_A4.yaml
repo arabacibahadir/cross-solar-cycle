@@ -1,0 +1,5 @@
+name: SYN2_A4
+dataset: syn_band2
+gate: ordinal
+window: 1
+min_valid: 1

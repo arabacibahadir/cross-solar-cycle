@@ -1,0 +1,4 @@
+name: A5
+gate: ordinal
+temporal: transformer
+fusion: gated

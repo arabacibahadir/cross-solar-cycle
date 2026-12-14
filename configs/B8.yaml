@@ -1,0 +1,4 @@
+name: B8
+kind: tabular
+input: none
+tabular: size_logreg

@@ -1,0 +1,5 @@
+name: A9
+gate: ordinal
+temporal: transformer
+fusion: late
+init_from: {a5: A5, b7: B7}

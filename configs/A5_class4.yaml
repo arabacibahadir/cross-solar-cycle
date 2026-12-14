@@ -1,0 +1,5 @@
+name: A5_class4
+task: class4
+gate: ordinal
+temporal: transformer
+fusion: gated

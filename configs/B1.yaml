@@ -1,0 +1,4 @@
+name: B1
+kind: tabular
+input: none
+tabular: logreg

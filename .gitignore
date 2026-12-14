@@ -1,0 +1,46 @@
+# Data products and model outputs are never committed
+/data/
+data_refs/
+raw/
+tiers/
+shards/
+cache/
+checkpoints/
+runs/
+reports/
+synthetic/
+*.fits
+*.npz
+*.npy
+*.pt
+*.h5
+*.hdf5
+*.tar
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Manuscript files and local notes
+paper/
+*.docx
+*.pdf
+
+# Editor, OS and tool files
+.DS_Store
+.idea/
+.vscode/
+*.log
+.env
+

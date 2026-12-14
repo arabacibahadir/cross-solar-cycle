@@ -1,0 +1,4 @@
+name: A5_gru
+gate: ordinal
+temporal: gru
+fusion: gated

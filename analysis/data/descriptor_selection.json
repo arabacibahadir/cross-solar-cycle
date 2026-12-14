@@ -1,0 +1,593 @@
+{
+ "selected_on_val": "t1_ropi_unsigned_flux",
+ "val_ranking": [
+  "t1_ropi_unsigned_flux",
+  "t1_ropi_area_px",
+  "t1_ropi_perimeter_px",
+  "t2_ropi_area_px",
+  "t2_ropi_unsigned_flux",
+  "t2_ropi_perimeter_px",
+  "t2_hu_3",
+  "t2_hu_4",
+  "t2_hu_1",
+  "t1_mpil_unsigned_flux",
+  "t1_mpil_px",
+  "t2_hu_2",
+  "t2_aspect_ratio",
+  "t1_mpil_count",
+  "t3_ropi_area_px",
+  "t3_ropi_unsigned_flux",
+  "t3_ropi_perimeter_px",
+  "t3_hu_1",
+  "t2_mpil_px",
+  "t2_mpil_unsigned_flux",
+  "t3_hu_2",
+  "t3_ropi_bbox_ratio",
+  "t3_convexity_ratio",
+  "t2_hu_5",
+  "t2_mpil_count",
+  "t3_aspect_ratio",
+  "t3_hu_3",
+  "t3_hu_4",
+  "t1_aspect_ratio",
+  "t2_hu_6",
+  "t1_hu_4",
+  "t1_hu_3",
+  "t2_ropi_bbox_ratio",
+  "t1_hu_1",
+  "t2_convexity_ratio",
+  "t1_hu_2",
+  "t3_hu_5",
+  "t1_hu_5",
+  "t3_hu_6",
+  "t1_hu_6",
+  "t4_ropi_unsigned_flux",
+  "t4_ropi_area_px",
+  "t4_convexity_ratio",
+  "t4_ropi_bbox_ratio",
+  "t4_hu_1",
+  "t4_hu_2",
+  "t4_ropi_perimeter_px",
+  "t4_aspect_ratio",
+  "t1_ropi_bbox_ratio",
+  "t4_hu_3",
+  "t4_hu_4",
+  "t1_convexity_ratio",
+  "t4_hu_5",
+  "t3_mpil_px",
+  "t3_mpil_unsigned_flux",
+  "t3_mpil_count",
+  "t4_hu_6",
+  "t4_mpil_count",
+  "t4_mpil_px",
+  "t4_mpil_unsigned_flux",
+  "t4_hu_7",
+  "t1_hu_7",
+  "t3_hu_7",
+  "t2_hu_7"
+ ],
+ "val": {
+  "flux": {
+   "overall": 0.8801919631532946,
+   "within": 0.6764037493452912
+  },
+  "t1_mpil_count": {
+   "overall": 0.7783189182084463,
+   "within": 0.6857445594637789
+  },
+  "t1_mpil_px": {
+   "overall": 0.8189312830935215,
+   "within": 0.706307576996909
+  },
+  "t1_ropi_area_px": {
+   "overall": 0.933176944276053,
+   "within": 0.9069939364746273
+  },
+  "t1_ropi_perimeter_px": {
+   "overall": 0.9277243634036401,
+   "within": 0.8958375795296204
+  },
+  "t1_ropi_unsigned_flux": {
+   "overall": 0.9372209104069587,
+   "within": 0.9196946613567899
+  },
+  "t1_mpil_unsigned_flux": {
+   "overall": 0.8205988418764598,
+   "within": 0.7137880319254007
+  },
+  "t1_convexity_ratio": {
+   "overall": 0.5336863104220677,
+   "within": 0.5081908662821821
+  },
+  "t1_ropi_bbox_ratio": {
+   "overall": 0.54962575645625,
+   "within": 0.5164310584680274
+  },
+  "t1_aspect_ratio": {
+   "overall": 0.6992973931779054,
+   "within": 0.6605455750272945
+  },
+  "t1_hu_1": {
+   "overall": 0.6718676047246231,
+   "within": 0.6986387269687185
+  },
+  "t1_hu_2": {
+   "overall": 0.6395978628517871,
+   "within": 0.6858528240973375
+  },
+  "t1_hu_3": {
+   "overall": 0.6757178772116346,
+   "within": 0.7004335863366439
+  },
+  "t1_hu_4": {
+   "overall": 0.6760521828135105,
+   "within": 0.6977791157487732
+  },
+  "t1_hu_5": {
+   "overall": 0.5999405844421064,
+   "within": 0.6088096924271483
+  },
+  "t1_hu_6": {
+   "overall": 0.5835826422119325,
+   "within": 0.6015127058272106
+  },
+  "t1_hu_7": {
+   "overall": 0.4870138196641466,
+   "within": 0.4579541359086797
+  },
+  "t2_mpil_count": {
+   "overall": 0.7089435884632322,
+   "within": 0.6180911061840058
+  },
+  "t2_mpil_px": {
+   "overall": 0.7179083896395358,
+   "within": 0.6223373389458845
+  },
+  "t2_ropi_area_px": {
+   "overall": 0.9208561890144097,
+   "within": 0.8397309470855323
+  },
+  "t2_ropi_perimeter_px": {
+   "overall": 0.9144547019901716,
+   "within": 0.8317002892646531
+  },
+  "t2_ropi_unsigned_flux": {
+   "overall": 0.915167665652633,
+   "within": 0.841795810279893
+  },
+  "t2_mpil_unsigned_flux": {
+   "overall": 0.7173912155567882,
+   "within": 0.6219429377323643
+  },
+  "t2_convexity_ratio": {
+   "overall": 0.6696228728170791,
+   "within": 0.6346038197638897
+  },
+  "t2_ropi_bbox_ratio": {
+   "overall": 0.6745509553475079,
+   "within": 0.6362325478967069
+  },
+  "t2_aspect_ratio": {
+   "overall": 0.7977140403439239,
+   "within": 0.7310669306331251
+  },
+  "t2_hu_1": {
+   "overall": 0.8232572408824489,
+   "within": 0.7819478778746568
+  },
+  "t2_hu_2": {
+   "overall": 0.8005584555732238,
+   "within": 0.7720244830551976
+  },
+  "t2_hu_3": {
+   "overall": 0.8272502135858406,
+   "within": 0.7770918795333028
+  },
+  "t2_hu_4": {
+   "overall": 0.8262590278788637,
+   "within": 0.7770215672135242
+  },
+  "t2_hu_5": {
+   "overall": 0.7091857266310064,
+   "within": 0.7201736149815854
+  },
+  "t2_hu_6": {
+   "overall": 0.6866845427727525,
+   "within": 0.7083257791451845
+  },
+  "t2_hu_7": {
+   "overall": 0.4725704188370734,
+   "within": 0.4763732262347906
+  },
+  "t3_mpil_count": {
+   "overall": 0.528957249665418,
+   "within": 0.5086280543617319
+  },
+  "t3_mpil_px": {
+   "overall": 0.5290161661909737,
+   "within": 0.5086563866934994
+  },
+  "t3_ropi_area_px": {
+   "overall": 0.7329019083610795,
+   "within": 0.6141900637754872
+  },
+  "t3_ropi_perimeter_px": {
+   "overall": 0.7232324274591239,
+   "within": 0.6069132746925407
+  },
+  "t3_ropi_unsigned_flux": {
+   "overall": 0.7324210638325315,
+   "within": 0.6147423397726529
+  },
+  "t3_mpil_unsigned_flux": {
+   "overall": 0.5290135405131342,
+   "within": 0.5086446774040428
+  },
+  "t3_convexity_ratio": {
+   "overall": 0.7144110404993148,
+   "within": 0.607026523984844
+  },
+  "t3_ropi_bbox_ratio": {
+   "overall": 0.7144290286957413,
+   "within": 0.6074235923663928
+  },
+  "t3_aspect_ratio": {
+   "overall": 0.7079010945544977,
+   "within": 0.5952753732883724
+  },
+  "t3_hu_1": {
+   "overall": 0.7191814671980671,
+   "within": 0.6073884290180518
+  },
+  "t3_hu_2": {
+   "overall": 0.7168622873431273,
+   "within": 0.6051054395827855
+  },
+  "t3_hu_3": {
+   "overall": 0.7051456836620191,
+   "within": 0.5933613286891376
+  },
+  "t3_hu_4": {
+   "overall": 0.7043184953361206,
+   "within": 0.5927559993270961
+  },
+  "t3_hu_5": {
+   "overall": 0.6058262178999366,
+   "within": 0.552399403399841
+  },
+  "t3_hu_6": {
+   "overall": 0.5871516754281388,
+   "within": 0.5395447496173725
+  },
+  "t3_hu_7": {
+   "overall": 0.4748194884872471,
+   "within": 0.48441294606899155
+  },
+  "t4_mpil_count": {
+   "overall": 0.5,
+   "within": 0.5
+  },
+  "t4_mpil_px": {
+   "overall": 0.5,
+   "within": 0.5
+  },
+  "t4_ropi_area_px": {
+   "overall": 0.5662197256274142,
+   "within": 0.5169944740117424
+  },
+  "t4_ropi_perimeter_px": {
+   "overall": 0.5612314828292952,
+   "within": 0.5158616542079674
+  },
+  "t4_ropi_unsigned_flux": {
+   "overall": 0.5662206545953047,
+   "within": 0.5170002032641234
+  },
+  "t4_mpil_unsigned_flux": {
+   "overall": 0.5,
+   "within": 0.5
+  },
+  "t4_convexity_ratio": {
+   "overall": 0.5660580928918755,
+   "within": 0.5168596668770982
+  },
+  "t4_ropi_bbox_ratio": {
+   "overall": 0.5660489260516991,
+   "within": 0.5168448508660834
+  },
+  "t4_aspect_ratio": {
+   "overall": 0.5527622821839008,
+   "within": 0.5136138992195566
+  },
+  "t4_hu_1": {
+   "overall": 0.563044728345221,
+   "within": 0.5161736876611815
+  },
+  "t4_hu_2": {
+   "overall": 0.5630395384089067,
+   "within": 0.5161684142554517
+  },
+  "t4_hu_3": {
+   "overall": 0.5457049207966583,
+   "within": 0.5114037659127046
+  },
+  "t4_hu_4": {
+   "overall": 0.5457028786027832,
+   "within": 0.5113974581646065
+  },
+  "t4_hu_5": {
+   "overall": 0.5297353485641073,
+   "within": 0.5073553944144243
+  },
+  "t4_hu_6": {
+   "overall": 0.5246027088396594,
+   "within": 0.5060522674519946
+  },
+  "t4_hu_7": {
+   "overall": 0.4955951720694211,
+   "within": 0.49902175757454437
+  }
+ },
+ "test": {
+  "flux": {
+   "overall": 0.8529303993178412,
+   "within": 0.6322005158762101
+  },
+  "t1_mpil_count": {
+   "overall": 0.7206604842692585,
+   "within": 0.6846565974725435
+  },
+  "t1_mpil_px": {
+   "overall": 0.7697396406453764,
+   "within": 0.7155634076600551
+  },
+  "t1_ropi_area_px": {
+   "overall": 0.8878979494906529,
+   "within": 0.7931004502984115
+  },
+  "t1_ropi_perimeter_px": {
+   "overall": 0.882132460399403,
+   "within": 0.7820864969103052
+  },
+  "t1_ropi_unsigned_flux": {
+   "overall": 0.8920351271783119,
+   "within": 0.8011755881997533
+  },
+  "t1_mpil_unsigned_flux": {
+   "overall": 0.7707489358178204,
+   "within": 0.721287259097654
+  },
+  "t1_convexity_ratio": {
+   "overall": 0.4982732659235759,
+   "within": 0.5436866131422556
+  },
+  "t1_ropi_bbox_ratio": {
+   "overall": 0.5115483472666386,
+   "within": 0.5554037188492523
+  },
+  "t1_aspect_ratio": {
+   "overall": 0.6178499668330791,
+   "within": 0.650744798035565
+  },
+  "t1_hu_1": {
+   "overall": 0.6657947348100366,
+   "within": 0.5823489759659891
+  },
+  "t1_hu_2": {
+   "overall": 0.6492070202952325,
+   "within": 0.5574863806311077
+  },
+  "t1_hu_3": {
+   "overall": 0.6690808870051848,
+   "within": 0.5903677354303628
+  },
+  "t1_hu_4": {
+   "overall": 0.6670967702325364,
+   "within": 0.5882301641407305
+  },
+  "t1_hu_5": {
+   "overall": 0.6247313691937182,
+   "within": 0.5407929029680363
+  },
+  "t1_hu_6": {
+   "overall": 0.6172604254890994,
+   "within": 0.5374526123509258
+  },
+  "t1_hu_7": {
+   "overall": 0.49924281697589634,
+   "within": 0.5023908736077759
+  },
+  "t2_mpil_count": {
+   "overall": 0.6441694015609454,
+   "within": 0.623998774301828
+  },
+  "t2_mpil_px": {
+   "overall": 0.653365387893653,
+   "within": 0.6295054290076731
+  },
+  "t2_ropi_area_px": {
+   "overall": 0.8345835062939352,
+   "within": 0.7566527750921598
+  },
+  "t2_ropi_perimeter_px": {
+   "overall": 0.827298383598795,
+   "within": 0.7531855121063835
+  },
+  "t2_ropi_unsigned_flux": {
+   "overall": 0.8295943614254453,
+   "within": 0.7541929138107013
+  },
+  "t2_mpil_unsigned_flux": {
+   "overall": 0.6536335621755924,
+   "within": 0.6304130021970872
+  },
+  "t2_convexity_ratio": {
+   "overall": 0.5988956279908499,
+   "within": 0.5892667613347375
+  },
+  "t2_ropi_bbox_ratio": {
+   "overall": 0.603222283798484,
+   "within": 0.5941461098621208
+  },
+  "t2_aspect_ratio": {
+   "overall": 0.6875810163999138,
+   "within": 0.6751267873964927
+  },
+  "t2_hu_1": {
+   "overall": 0.7407130501234591,
+   "within": 0.6825205495357054
+  },
+  "t2_hu_2": {
+   "overall": 0.7294334317645411,
+   "within": 0.6678408697192697
+  },
+  "t2_hu_3": {
+   "overall": 0.7452889506962055,
+   "within": 0.6889232593690771
+  },
+  "t2_hu_4": {
+   "overall": 0.7439867504889357,
+   "within": 0.6865083022453016
+  },
+  "t2_hu_5": {
+   "overall": 0.6785404539505024,
+   "within": 0.6017707824946001
+  },
+  "t2_hu_6": {
+   "overall": 0.6627985217375895,
+   "within": 0.5848578738822648
+  },
+  "t2_hu_7": {
+   "overall": 0.5040706548669681,
+   "within": 0.480107389426003
+  },
+  "t3_mpil_count": {
+   "overall": 0.5229267148757285,
+   "within": 0.5175681685792022
+  },
+  "t3_mpil_px": {
+   "overall": 0.5230016782672637,
+   "within": 0.5176515253097627
+  },
+  "t3_ropi_area_px": {
+   "overall": 0.664910994304409,
+   "within": 0.6308854897018461
+  },
+  "t3_ropi_perimeter_px": {
+   "overall": 0.6553868332255093,
+   "within": 0.6239779886597293
+  },
+  "t3_ropi_unsigned_flux": {
+   "overall": 0.6637459324279549,
+   "within": 0.6305742347437711
+  },
+  "t3_mpil_unsigned_flux": {
+   "overall": 0.5230049327130312,
+   "within": 0.5176482628062418
+  },
+  "t3_convexity_ratio": {
+   "overall": 0.6481918734467744,
+   "within": 0.6206777895166176
+  },
+  "t3_ropi_bbox_ratio": {
+   "overall": 0.6483439954365486,
+   "within": 0.62108951114238
+  },
+  "t3_aspect_ratio": {
+   "overall": 0.6440030225895358,
+   "within": 0.613149409573259
+  },
+  "t3_hu_1": {
+   "overall": 0.6508180617847665,
+   "within": 0.6254889288833254
+  },
+  "t3_hu_2": {
+   "overall": 0.6492024770658583,
+   "within": 0.624239728778179
+  },
+  "t3_hu_3": {
+   "overall": 0.6357225197377869,
+   "within": 0.6084169554643795
+  },
+  "t3_hu_4": {
+   "overall": 0.6348331308120677,
+   "within": 0.6076378118606218
+  },
+  "t3_hu_5": {
+   "overall": 0.5821491079784507,
+   "within": 0.5636173785802928
+  },
+  "t3_hu_6": {
+   "overall": 0.5695811330427382,
+   "within": 0.5514758320043994
+  },
+  "t3_hu_7": {
+   "overall": 0.49711408030192733,
+   "within": 0.4974731552781132
+  },
+  "t4_mpil_count": {
+   "overall": 0.5022061177637063,
+   "within": 0.5009280617710206
+  },
+  "t4_mpil_px": {
+   "overall": 0.5022062400164795,
+   "within": 0.5009282884628348
+  },
+  "t4_ropi_area_px": {
+   "overall": 0.528586377093402,
+   "within": 0.5174211764356274
+  },
+  "t4_ropi_perimeter_px": {
+   "overall": 0.5254424121403685,
+   "within": 0.5164378712332847
+  },
+  "t4_ropi_unsigned_flux": {
+   "overall": 0.5285647556645473,
+   "within": 0.5174226794980009
+  },
+  "t4_mpil_unsigned_flux": {
+   "overall": 0.502206261389342,
+   "within": 0.5009283070507554
+  },
+  "t4_convexity_ratio": {
+   "overall": 0.5283513429308133,
+   "within": 0.5172691049426328
+  },
+  "t4_ropi_bbox_ratio": {
+   "overall": 0.5283539534122347,
+   "within": 0.5172669272648898
+  },
+  "t4_aspect_ratio": {
+   "overall": 0.5228575958934341,
+   "within": 0.5151604061235329
+  },
+  "t4_hu_1": {
+   "overall": 0.5272440743431049,
+   "within": 0.5168279800242165
+  },
+  "t4_hu_2": {
+   "overall": 0.5267427507713175,
+   "within": 0.5166584867317742
+  },
+  "t4_hu_3": {
+   "overall": 0.5206585895222555,
+   "within": 0.5141119185946754
+  },
+  "t4_hu_4": {
+   "overall": 0.5206461116176916,
+   "within": 0.5140950747845573
+  },
+  "t4_hu_5": {
+   "overall": 0.5144850655567588,
+   "within": 0.5089206702169496
+  },
+  "t4_hu_6": {
+   "overall": 0.51234324121046,
+   "within": 0.5065409808660377
+  },
+  "t4_hu_7": {
+   "overall": 0.4998109256133971,
+   "within": 0.4995437456679902
+  }
+ }
+}

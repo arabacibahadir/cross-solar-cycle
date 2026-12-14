@@ -1,0 +1,5 @@
+name: SYN3_A3
+dataset: syn_band3
+gate: free
+window: 1
+min_valid: 1

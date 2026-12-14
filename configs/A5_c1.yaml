@@ -1,0 +1,5 @@
+name: A5_c1
+task: c1
+gate: ordinal
+temporal: transformer
+fusion: gated

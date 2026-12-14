@@ -1,0 +1,5 @@
+name: A6
+gate: ordinal
+temporal: transformer
+fusion: gated
+lambda_kl: 0.1
